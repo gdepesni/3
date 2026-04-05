@@ -1,0 +1,22 @@
+document.addEventListener('keydown', function(event) {
+  if (event.code === 'Space') {
+    event.preventDefault();
+
+    // 1. Первый вопрос
+    let answer1 = confirm('Вы любите программировать?');
+    
+    // 2. Второй вопрос
+    let answer2 = confirm('Вы пьете кофе?');
+
+    // 3. Логика для 4 вариантов ответа
+    if (answer1 && answer2) {
+      alert('Вы — классический программист!');
+    } else if (answer1 && !answer2) {
+      alert('Программист на чистом энтузиазме, это круто!');
+    } else if (!answer1 && answer2) {
+      alert('Кофе любите, осталось полюбить код!');
+    } else {
+      alert('Похоже, вы здесь просто отдыхаете!');
+    }
+  }
+});
